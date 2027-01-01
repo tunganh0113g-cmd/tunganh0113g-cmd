@@ -35,15 +35,6 @@ Clean deobfuscation, Yarn 1.21.11 remapping, and structural recovery studies for
 | **[Alice-Client-Src](https://github.com/tunganh0113g-cmd/Alice-Client-Src)** | Standalone ALICE Client `0.1.0-dev` source archive targeting Minecraft 1.21.11. |
 | **[seatech-addon-src](https://github.com/tunganh0113g-cmd/seatech-addon-src)** | Decompiled and rebuilt SeaTech Easyplace `1.0.3` addon source mapped to Yarn 1.21.11. |
 
-### Stack
-
-| Area | Tools |
-| :--- | :--- |
-| **Languages** | `Java (17 / 21 / 25)` `JVM Bytecode` `Python` `SQL` `JavaScript` `HTML / CSS` |
-| **Minecraft &amp; Runtime** | `Fabric Loader` `Fabric Loom` `Sponge Mixin` `Meteor Client` `Paper / Folia` `PacketEvents` `ASM` |
-| **Reverse Engineering** | `Vineflower` `JADX` `Bytecode Viewer` `ProGuard` `Yarn Mappings` |
-| **Build &amp; Tooling** | `Gradle (Groovy / KTS)` `Apache Maven` `Git` `GitHub Actions` `IntelliJ IDEA` `VS Code` |
-
 ---
 
 <sub>Open to Java systems, Minecraft client/plugin engineering, and bytecode tooling collaborations.</sub>

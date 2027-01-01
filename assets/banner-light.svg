@@ -1,15 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="220" viewBox="0 0 860 220" role="img" aria-label="chauw9 — Đặng Châu, Java Systems, Minecraft Fabric and Paper/Folia, Reverse Engineering">
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="190" viewBox="0 0 860 190" role="img" aria-label="chauw9 — Đặng Châu, Java Systems, Minecraft Fabric and Paper/Folia, Reverse Engineering">
   <defs>
     <linearGradient id="bg-light" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#f7f5ff"/>
       <stop offset="55%" stop-color="#efeaff"/>
       <stop offset="100%" stop-color="#edf6ff"/>
     </linearGradient>
-    <radialGradient id="glow-violet-l" cx="76%" cy="32%" r="44%">
-      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.11"/>
+    <radialGradient id="glow-violet-l" cx="28%" cy="22%" r="55%">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.1"/>
       <stop offset="100%" stop-color="#7c3aed" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glow-cyan-l" cx="88%" cy="82%" r="36%">
+    <radialGradient id="glow-cyan-l" cx="76%" cy="82%" r="48%">
       <stop offset="0%" stop-color="#0284c7" stop-opacity="0.09"/>
       <stop offset="100%" stop-color="#0284c7" stop-opacity="0"/>
     </radialGradient>
@@ -17,72 +17,31 @@
       <stop offset="0%" stop-color="#5b21b6"/>
       <stop offset="100%" stop-color="#0284c7"/>
     </linearGradient>
-    <pattern id="grid-light" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="1" cy="1" r="0.9" fill="#6d28d9" fill-opacity="0.16"/>
-    </pattern>
     <clipPath id="clip-light">
-      <rect x="0.5" y="0.5" width="859" height="219" rx="14"/>
+      <rect x="0.5" y="0.5" width="859" height="189" rx="14"/>
     </clipPath>
   </defs>
 
   <g clip-path="url(#clip-light)">
     <!-- Background -->
-    <rect x="0" y="0" width="860" height="220" fill="url(#bg-light)"/>
-    <rect x="478" y="0" width="382" height="220" fill="url(#grid-light)"/>
-    <rect x="0" y="0" width="860" height="220" fill="url(#glow-violet-l)"/>
-    <rect x="0" y="0" width="860" height="220" fill="url(#glow-cyan-l)"/>
+    <rect x="0" y="0" width="860" height="190" fill="url(#bg-light)"/>
+    <rect x="0" y="0" width="860" height="190" fill="url(#glow-violet-l)"/>
+    <rect x="0" y="0" width="860" height="190" fill="url(#glow-cyan-l)"/>
 
     <!-- Subtle top hairline -->
     <rect x="0" y="0" width="860" height="2.5" fill="url(#accent-bar-l)" opacity="0.82"/>
 
-    <!-- Left identity block -->
-    <rect x="48" y="46" width="36" height="3" rx="1.5" fill="url(#accent-bar-l)"/>
+    <!-- Centered identity block -->
+    <rect x="412" y="34" width="36" height="3" rx="1.5" fill="url(#accent-bar-l)"/>
 
-    <text x="48" y="98" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="42" font-weight="800" letter-spacing="-1" fill="#171033">chauw9<tspan dx="14" font-size="20" font-weight="500" letter-spacing="0" fill="#5c4f82">Đặng Châu</tspan></text>
+    <text x="430" y="84" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="42" font-weight="800" letter-spacing="-1" fill="#171033">chauw9<tspan dx="14" font-size="20" font-weight="500" letter-spacing="0" fill="#5c4f82">Đặng Châu</tspan></text>
 
-    <text x="48" y="132" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="15.5" font-weight="600" fill="#2e2354">Java Systems, Minecraft Fabric &amp; Paper/Folia</text>
-    <text x="48" y="155" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="15.5" font-weight="400" fill="#544778">Reverse Engineering &amp; Client Architecture</text>
+    <text x="430" y="116" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="15.5" font-weight="600" fill="#2e2354">Java Systems, Minecraft Fabric &amp; Paper/Folia</text>
+    <text x="430" y="138" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="400" fill="#544778">Reverse Engineering &amp; Client Architecture</text>
 
-    <!-- Bottom metadata -->
-    <text x="48" y="190" font-family="Cascadia Code, JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#5b4e80">Ninh Bình, Vietnam</text>
-    <line x1="204" y1="179" x2="204" y2="192" stroke="#c8bfe6" stroke-width="1"/>
-    <text x="218" y="190" font-family="Cascadia Code, JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" fill="#0369a1">chauw9.asia</text>
-
-    <!-- Vertical separator -->
-    <line x1="478" y1="28" x2="478" y2="192" stroke="#d5cdf0" stroke-width="1"/>
-
-    <!-- Right architecture pipeline motif -->
-    <!-- Node 1: Bytecode -->
-    <rect x="508" y="30" width="304" height="44" rx="8" fill="#ffffff" fill-opacity="0.94" stroke="#c4b5fd" stroke-width="1"/>
-    <circle cx="532" cy="52" r="4" fill="#6d28d9"/>
-    <text x="548" y="48" font-family="Cascadia Code, JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#1e153d">0xCAFEBABE</text>
-    <rect x="742" y="37" width="56" height="17" rx="4" fill="#ede9fe" stroke="#a78bfa" stroke-width="0.75"/>
-    <text x="770" y="49" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" font-weight="700" fill="#4c1d95">JVM</text>
-    <text x="548" y="65" font-family="Cascadia Code, JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#5a4d80">deobf · invokedynamic · yarn</text>
-
-    <!-- Connector 1 -> 2 -->
-    <line x1="532" y1="74" x2="532" y2="88" stroke="#7c3aed" stroke-width="1.5" stroke-dasharray="3 2.5" opacity="0.75"/>
-
-    <!-- Node 2: Runtime / Mixins -->
-    <rect x="508" y="88" width="304" height="44" rx="8" fill="#ffffff" fill-opacity="0.94" stroke="#b9c0fa" stroke-width="1"/>
-    <circle cx="532" cy="110" r="4" fill="#4f46e5"/>
-    <text x="548" y="106" font-family="Cascadia Code, JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#1e153d">Mixin &amp; Pathing</text>
-    <rect x="742" y="95" width="56" height="17" rx="4" fill="#e0e7ff" stroke="#818cf8" stroke-width="0.75"/>
-    <text x="770" y="107" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" font-weight="700" fill="#312e81">CLIENT</text>
-    <text x="548" y="123" font-family="Cascadia Code, JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#52527a">fabric 1.21.11 · 3D A* · hooks</text>
-
-    <!-- Connector 2 -> 3 -->
-    <line x1="532" y1="132" x2="532" y2="146" stroke="#0284c7" stroke-width="1.5" stroke-dasharray="3 2.5" opacity="0.75"/>
-
-    <!-- Node 3: Packet Probe -->
-    <rect x="508" y="146" width="304" height="44" rx="8" fill="#ffffff" fill-opacity="0.94" stroke="#a5d8f3" stroke-width="1"/>
-    <circle cx="532" cy="168" r="4" fill="#0284c7"/>
-    <text x="548" y="164" font-family="Cascadia Code, JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#1e153d">Packet Verification</text>
-    <rect x="742" y="153" width="56" height="17" rx="4" fill="#e0f2fe" stroke="#38bdf8" stroke-width="0.75"/>
-    <text x="770" y="165" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" font-weight="700" fill="#075985">NET</text>
-    <text x="548" y="181" font-family="Cascadia Code, JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#3e647a">sign · anvil probe · folia</text>
+    <text x="430" y="168" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#5b4e80">Ninh Bình, Vietnam<tspan dx="10" fill="#c8bfe6">|</tspan><tspan dx="10" font-weight="600" fill="#0369a1">chauw9.asia</tspan></text>
   </g>
 
   <!-- Outer rounded border -->
-  <rect x="0.5" y="0.5" width="859" height="219" rx="14" fill="none" stroke="#d1c7ee" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="859" height="189" rx="14" fill="none" stroke="#d1c7ee" stroke-width="1"/>
 </svg>
