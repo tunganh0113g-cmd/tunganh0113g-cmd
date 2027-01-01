@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="190" viewBox="0 0 860 190" role="img" aria-label="chauw9 — Đặng Châu, Java Systems, Minecraft Fabric and Paper/Folia, Reverse Engineering">
+  <defs>
+    <linearGradient id="bg-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f7f5ff"/>
+      <stop offset="55%" stop-color="#efeaff"/>
+      <stop offset="100%" stop-color="#edf6ff"/>
+    </linearGradient>
+    <radialGradient id="glow-violet-l" cx="28%" cy="22%" r="55%">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-cyan-l" cx="76%" cy="82%" r="48%">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent-bar-l" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5b21b6"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+    <clipPath id="clip-light">
+      <rect x="0.5" y="0.5" width="859" height="189" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clip-light)">
+    <!-- Background -->
+    <rect x="0" y="0" width="860" height="190" fill="url(#bg-light)"/>
+    <rect x="0" y="0" width="860" height="190" fill="url(#glow-violet-l)"/>
+    <rect x="0" y="0" width="860" height="190" fill="url(#glow-cyan-l)"/>
+
+    <!-- Subtle top hairline -->
+    <rect x="0" y="0" width="860" height="2.5" fill="url(#accent-bar-l)" opacity="0.82"/>
+
+    <!-- Centered identity block -->
+    <rect x="412" y="34" width="36" height="3" rx="1.5" fill="url(#accent-bar-l)"/>
+
+    <text x="430" y="84" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="42" font-weight="800" letter-spacing="-1" fill="#171033">chauw9<tspan dx="14" font-size="20" font-weight="500" letter-spacing="0" fill="#5c4f82">Đặng Châu</tspan></text>
+
+    <text x="430" y="116" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="15.5" font-weight="600" fill="#2e2354">Java Systems, Minecraft Fabric &amp; Paper/Folia</text>
+    <text x="430" y="138" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="400" fill="#544778">Reverse Engineering &amp; Client Architecture</text>
+
+    <text x="430" y="168" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#5b4e80">Ninh Bình, Vietnam<tspan dx="10" fill="#c8bfe6">|</tspan><tspan dx="10" font-weight="600" fill="#0369a1">chauw9.asia</tspan></text>
+  </g>
+
+  <!-- Outer rounded border -->
+  <rect x="0.5" y="0.5" width="859" height="189" rx="14" fill="none" stroke="#d1c7ee" stroke-width="1"/>
+</svg>
