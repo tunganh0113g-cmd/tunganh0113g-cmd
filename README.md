@@ -1,72 +1,49 @@
-<div align="center">
-  <img src="https://avatars.githubusercontent.com/u/226661437?v=4" width="120" height="120" style="border-radius: 50%;" alt="chauw9 Avatar" />
-
-  # Hi there, I'm <span style="color: #6366f1;">Đặng Châu</span> (chauw9) 👋
-  
-  **Java Developer • Minecraft Fabric Modder & Client Architect • Reverse Engineer**
-  
-  <p>
-    <a href="https://chauw9.asia"><img src="https://img.shields.io/badge/Website-chauw9.asia-6366f1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="chauw9.asia" /></a>
-    <a href="mailto:tunganh0113g@gmail.com"><img src="https://img.shields.io/badge/Email-tunganh0113g%40gmail.com-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-    <a href="https://github.com/tunganh0113g-cmd"><img src="https://img.shields.io/badge/GitHub-tunganh0113g--cmd-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  </p>
-
-  <p align="center">
-    <i>"Crafting high-performance Java applications, optimized bytecode injections, and sleek client experiences."</i>
-  </p>
-</div>
-
----
-
-### 🚀 About Me
-
-- 💻 Passionate software developer specializing in **Java** systems & client development.
-- 🧱 Experienced in **Minecraft Fabric modding** (Mixins, Loom, bytecode manipulation, custom render pipelines).
-- 🛠️ Currently building **King Client** — an advanced custom Minecraft Fabric client.
-- 🔍 Interested in **Reverse Engineering, JVM Bytecode, Performance Profiling**, and Software Architecture.
-- 🌐 Personal Domain & Portfolio: [chauw9.asia](https://chauw9.asia)
-
----
-
-### 🛠️ Tech Stack & Skills
-
-| Category | Technologies & Tools |
-| :--- | :--- |
-| **Languages** | `Java (17 / 21 / 25)` • `JVM Bytecode` • `SQL` • `Python` • `JavaScript` • `HTML5 / CSS3` |
-| **Modding & Frameworks** | `Fabric Loader` • `Fabric Loom` • `Sponge Mixins` • `Fabric API` • `Minecraft 1.21.x` |
-| **Build & DevOps** | `Gradle (Groovy/Kotlin)` • `Apache Maven` • `Git` • `GitHub Actions` |
-| **Tools & Environment** | `IntelliJ IDEA` • `VS Code` • `ProGuard` • `JADX / Bytecode Viewer` • `Windows / Linux` |
-
----
-
-### 🌟 Featured Projects
-
-- 👑 **[King Client](https://github.com/tunganh0113g-cmd/King-Client)** — High-performance Minecraft Fabric client with modular mechanics, custom UI rendering, and specialized event handling.
-- 🛡️ **AttackDB** — High-throughput Java database and security query tool built with Maven.
-- 🌐 **[chauw9.asia](https://chauw9.asia)** — Personal web portfolio and interactive developer profile hosted on GitHub Pages.
-
----
-
-### 📊 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=tunganh0113g-cmd&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="chauw9's GitHub stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tunganh0113g-cmd&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top Languages" height="165" />
-</div>
+<a href="https://chauw9.asia">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
+    <img alt="chauw9 — Đặng Châu · Java Systems, Minecraft Fabric &amp; Paper/Folia, Reverse Engineering" src="./assets/banner-light.svg" width="100%">
+  </picture>
+</a>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=tunganh0113g-cmd&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub Streak" />
+  <a href="https://chauw9.asia"><strong>chauw9.asia</strong></a> &nbsp;&middot;&nbsp;
+  <a href="mailto:tunganh0113g@gmail.com">tunganh0113g@gmail.com</a> &nbsp;&middot;&nbsp;
+  <a href="https://github.com/tunganh0113g-cmd?tab=repositories">Repositories</a>
 </p>
 
+I build **Java systems**, **Minecraft Fabric clients &amp; Paper/Folia plugins**, and **bytecode analysis tooling** — focusing on packet-level client verification, Mixin architecture, autonomous pathfinding, and clean JVM deobfuscation.
+
+### Selected Work
+
+| Project | Stack | Summary |
+| :--- | :--- | :--- |
+| **[LuminolSpoof](https://github.com/tunganh0113g-cmd/LuminolSpoof)** | `Java` `Paper/Folia` `PacketEvents` | Anti-spoof and client-verification plugin with brand/channel/vhost checks, Sign &amp; Anvil translation/keybind probing (128 mod signatures), optional limbo hold, surge guard, client API hooks, Discord alerts, staff GUI, PlaceholderAPI, and a public Java API. |
+| **[king-addon](https://github.com/tunganh0113g-cmd/king-addon)** | `Java` `Fabric 1.21.11` `Meteor` | SMP automation addon (16 modules) built on `SmartPathfinder` — a GrimAC-aware 3D A\* navigation engine with persistent session storage and Windows System Tray background mode. |
+| **[chauw9.asia](https://chauw9.asia)** | `HTML` `CSS` `JavaScript` | Personal developer site and profile portal. |
+| **King Client** *(Private)* | `Java` `Fabric 1.21.x` `Mixins` | Custom modular Minecraft Fabric client with specialized event handling and rendering pipelines. |
+
+### Source Recovery Archive
+
+Clean deobfuscation, Yarn 1.21.11 remapping, and structural recovery studies for Minecraft Fabric clients and addons:
+
+| Repository | Notes |
+| :--- | :--- |
+| **[Student-Addon-SRC](https://github.com/tunganh0113g-cmd/Student-Addon-SRC)** | 76,538 encrypted constants resolved, 20,848 `invokedynamic` calls stripped, rebuilt for Fabric 1.21.11 with Yarn mappings (81 modules, 26 mixins). |
+| **[Alice-Addon-SRC](https://github.com/tunganh0113g-cmd/Alice-Addon-SRC)** | Deobfuscated `1.21.11-alice.12` addon source; stealer payloads removed, `ConstantDynamic` / `InvokeDynamic` resolved, Yarn mapped. |
+| **[HiewClient-Src](https://github.com/tunganh0113g-cmd/HiewClient-Src)** | Recovered `hiew` v1.0.3 (704 top-level classes via Vineflower 1.11.1), mapped to Yarn 1.21.11 with recovery notes. |
+| **[Alice-Client-Src](https://github.com/tunganh0113g-cmd/Alice-Client-Src)** | Standalone ALICE Client `0.1.0-dev` source archive targeting Minecraft 1.21.11. |
+| **[seatech-addon-src](https://github.com/tunganh0113g-cmd/seatech-addon-src)** | Decompiled and rebuilt SeaTech Easyplace `1.0.3` addon source mapped to Yarn 1.21.11. |
+
+### Stack
+
+| Area | Tools |
+| :--- | :--- |
+| **Languages** | `Java (17 / 21 / 25)` `JVM Bytecode` `Python` `SQL` `JavaScript` `HTML / CSS` |
+| **Minecraft &amp; Runtime** | `Fabric Loader` `Fabric Loom` `Sponge Mixin` `Meteor Client` `Paper / Folia` `PacketEvents` `ASM` |
+| **Reverse Engineering** | `Vineflower` `JADX` `Bytecode Viewer` `ProGuard` `Yarn Mappings` |
+| **Build &amp; Tooling** | `Gradle (Groovy / KTS)` `Apache Maven` `Git` `GitHub Actions` `IntelliJ IDEA` `VS Code` |
+
 ---
 
-### 📬 Connect With Me
-
-- **Portfolio**: [https://chauw9.asia](https://chauw9.asia)
-- **GitHub**: [@tunganh0113g-cmd](https://github.com/tunganh0113g-cmd)
-- **Email**: [tunganh0113g@gmail.com](mailto:tunganh0113g@gmail.com)
-
----
-<div align="center">
-  <sub>Designed with ❤️ by chauw9 • Hosted on GitHub Pages</sub>
-</div>
+<sub>Open to Java systems, Minecraft client/plugin engineering, and bytecode tooling collaborations.</sub>
